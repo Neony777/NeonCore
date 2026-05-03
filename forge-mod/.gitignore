@@ -1,0 +1,21 @@
+# Gradle build outputs
+build/
+.gradle/
+
+# NeoForge / ForgeGradle cache and generated sources
+run/
+runs/
+src/generated/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.settings/
+.classpath
+.project
+bin/
