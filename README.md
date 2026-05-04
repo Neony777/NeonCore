@@ -2,7 +2,7 @@
 
 **Modular SMP toolkit for Minecraft 1.21.1 (NeoForge)** — by **Neo (Neonekpro)**.
 
-NeonCore is an all-in-one server / single-player mod that bundles the systems most survival and PvP servers want, with deep `.toml` customization and **every feature individually toggleable** so you can mix and match. No external dependencies.
+NeonCore is an all-in-one SMP server mod that bundles the systems most survival and PvP servers want, with deep `.toml` customization and **every feature individually toggleable** so you can mix and match. No external dependencies.
 
 > [Download the latest release](../../releases/latest) · [Open an issue](../../issues)
 
